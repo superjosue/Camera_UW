@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Camera UW</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_focusing">Focusing...</string>
+    <string name="btn_simulate_focus">Sim Focus</string>
+    <string name="btn_simulate_shutter">Sim Shutter</string>
+</resources>
